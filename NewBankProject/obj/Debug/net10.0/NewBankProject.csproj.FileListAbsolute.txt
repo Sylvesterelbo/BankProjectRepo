@@ -1,0 +1,14 @@
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\bin\Debug\net10.0\NewBankProject.exe
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\bin\Debug\net10.0\NewBankProject.deps.json
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\bin\Debug\net10.0\NewBankProject.runtimeconfig.json
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\bin\Debug\net10.0\NewBankProject.dll
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\bin\Debug\net10.0\NewBankProject.pdb
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.AssemblyInfoInputs.cache
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.AssemblyInfo.cs
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.csproj.CoreCompileInputs.cache
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.dll
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\refint\NewBankProject.dll
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.pdb
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\NewBankProject.genruntimeconfig.cache
+C:\Users\Sylvester\source\repos\NewBankProject\NewBankProject\obj\Debug\net10.0\ref\NewBankProject.dll
